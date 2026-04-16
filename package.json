@@ -1,0 +1,34 @@
+{
+  "name": "ressence-watchface",
+  "author": "James DelVesco + Claude",
+  "version": "1.0.0",
+  "keywords": ["pebble-app"],
+  "private": true,
+  "dependencies": {},
+  "pebble": {
+    "displayName": "Essence",
+    "uuid": "59f06832-256e-4ec4-bfc9-ad48cb2810b1",
+    "sdkVersion": "3",
+    "enableMultiJS": true,
+    "targetPlatforms": ["gabbro"],
+    "capabilities": ["location"],
+    "messageKeys": ["TEMPERATURE", "REQUEST_WEATHER"],
+    "watchapp": {
+      "watchface": true
+    },
+    "resources": {
+      "media": [
+        {
+          "type": "font",
+          "name": "FONT_LEXEND_THIN_16",
+          "file": "fonts/LexendDeca-Thin.ttf"
+        },
+        {
+          "type": "font",
+          "name": "FONT_LEXEND_REGULAR_18",
+          "file": "fonts/LexendDeca-Regular.ttf"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,10 @@
+# Build artifacts
+build/
+.lock-waf_*
+
+# Screenshots (keep only app icons)
+pebble_screenshot_*.png
+screenshot_*.png
+
+# OS files
+.DS_Store
